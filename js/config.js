@@ -33,14 +33,16 @@ window.NTB_CONFIG = {
     revit: {
       version: "V1",
       fileName: "NTB_Tools_Revit_2020_2027_Setup.exe",
-      sizeLabel: "35.9 MB",
+      sizeLabel: "35.91 MB",
+      sha256: "EDD94DCE5C93A5CBF98E170A61EFF935CD8244DABB34656C4208EE85F9650A03",
       url: "downloads/NTB_Tools_Revit_2020_2027_Setup.exe",
       notes: "Bản phát hành V1 hỗ trợ trọn bộ Autodesk Revit 2020 – 2027 (39 tiện ích kết cấu, liên kết thép, cốt thép, BBS & xuất DWG)."
     },
     connector: {
       version: "V1",
       fileName: "NTB_AI_Connector_2020_2027_Setup.exe",
-      sizeLabel: "36.0 MB",
+      sizeLabel: "36.00 MB",
+      sha256: "28C489AB85FFE6694D6C3AC699C8D773603BE9AADAA3A8CB07A87883752A88DF",
       url: "downloads/NTB_AI_Connector_2020_2027_Setup.exe",
       notes: "NTB AI Connector Hub V1: Kết nối Claude Desktop & Antigravity ↔ Revit, AutoCAD, SAP2000 & ETABS. Tự động nạp add-in 2020–2027."
     }

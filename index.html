@@ -312,7 +312,8 @@
 
           <div class="tab-panel active" id="panel-check">
             <form class="form-row" id="formCheckLicense">
-              <input type="email" id="checkEmail" placeholder="Nhập Gmail đã đăng ký…" required />
+              <input type="email" id="checkEmail" placeholder="Nhập Gmail đã đăng ký *" required />
+              <input type="password" id="checkPassword" placeholder="Mật khẩu tài khoản *" minlength="4" required />
               <button type="submit" class="btn-dce-solid sm" id="btnCheckSubmit">Kiểm tra</button>
             </form>
             <div id="checkResults" class="license-results"></div>

@@ -231,6 +231,7 @@
             </div>
           </div>
           <p>${esc(notes)}</p>
+          ${fb.sha256 ? `<div class="dl-sha" title="Mã kiểm tra toàn vẹn tệp">SHA-256: ${esc(fb.sha256)}</div>` : ""}
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
             ${dlBtn}
             <button class="btn-dce-outline sm" data-goto="account" data-account-tab="register">Dùng thử 14 ngày</button>
@@ -245,6 +246,16 @@
 
   async function apiGet(params) {
     const res = await fetch(`${CFG.googleScriptUrl}?${new URLSearchParams(params).toString()}`, { method: "GET", redirect: "follow" });
+    return JSON.parse(await res.text());
+  }
+
+  async function apiPost(payload) {
+    const res = await fetch(CFG.googleScriptUrl, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload),
+      redirect: "follow"
+    });
     return JSON.parse(await res.text());
   }
 
@@ -287,20 +298,22 @@
   async function handleCheck(e) {
     e.preventDefault();
     const email = $("#checkEmail").value.trim().toLowerCase();
-    if (!email) return;
+    const password = $("#checkPassword").value.trim();
+    if (!email || !password) return;
     const btn = $("#btnCheckSubmit");
     btn.disabled = true;
     btn.textContent = "Đang kiểm tra…";
     try {
       const [revit, conn] = await Promise.all([
-        apiGet({ action: "check", email, product: "revit" }),
-        apiGet({ action: "check", email, product: "connector" })
+        apiPost({ action: "check", email, password, product: "revit" }),
+        apiPost({ action: "check", email, password, product: "connector" })
       ]);
       const card = (name, d) => {
         const st = d.status || (d.success ? "ACTIVE" : "NOT_FOUND");
         return `
           <div class="lic-box">
             <h4><span>${esc(name)}</span><span class="lic-status ${esc(st)}">${esc(st)}</span></h4>
+            ${d.customer ? `<p><strong>Khách hàng:</strong> ${esc(d.customer)}</p>` : ""}
             ${d.plan ? `<p><strong>Gói:</strong> ${esc(d.plan)}</p>` : ""}
             ${d.expiry ? `<p><strong>Hạn:</strong> ${esc(d.expiry)}${typeof d.daysRemaining === "number" ? ` (còn ${d.daysRemaining} ngày)` : ""}</p>` : ""}
             <p>${esc(d.message || "")}</p>
@@ -333,17 +346,17 @@
       const msgs = [];
       let ok = true;
       if (wantRev) {
-        const r = await apiGet({ action: "register", email, password, name, phone, machineId: "", product: "revit" });
+        const r = await apiPost({ action: "register", email, password, name, phone, machineId: "", product: "revit" });
         msgs.push(`Revit: ${r.message}`);
         if (!r.success) ok = false;
       }
       if (wantCon) {
-        const c = await apiGet({ action: "register", email, password, name, phone, machineId: "", product: "connector" });
+        const c = await apiPost({ action: "register", email, password, name, phone, machineId: "", product: "connector" });
         msgs.push(`AI Hub: ${c.message}`);
         if (!c.success) ok = false;
       }
       showAlert("#registerResult", ok, msgs.join(" | "));
-      if (ok) { toast("Đã kích hoạt 14 ngày dùng thử!"); $("#checkEmail").value = email; }
+      if (ok) { toast("Đã kích hoạt 14 ngày dùng thử!"); $("#checkEmail").value = email; $("#checkPassword").value = password; }
     } catch (err) {
       showAlert("#registerResult", false, err.message);
     } finally {
@@ -378,7 +391,7 @@
     const btn = $("#btnResetSubmit");
     btn.disabled = true;
     try {
-      const r = await apiGet({ action: "resetPassword", email, otp, newPassword, product });
+      const r = await apiPost({ action: "resetPassword", email, otp, newPassword, product });
       showAlert("#resetResult", Boolean(r.success), r.message || "");
     } catch (err) {
       showAlert("#resetResult", false, err.message);
