@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nguyenthanhbinhthu3110-star.github.io/sitemap.xml
