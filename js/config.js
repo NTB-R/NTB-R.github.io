@@ -64,7 +64,7 @@ window.NTB_CONFIG = {
 
   // Bảng giá tham khảo — dễ dàng tự chỉnh sửa số tiền & quyền lợi bên dưới
   pricingNote: "Giá tham khảo (chỉnh sửa trực tiếp trong js/config.js) • Kích hoạt theo tài khoản Gmail & khóa máy an toàn.",
-  pricingNote_en: "Reference pricing (editable in js/config.js) • Hardware-bound licensing synchronized online via Gmail.",
+  pricingNote_en: "Reference pricing (USD — editable in js/config.js) • Hardware-bound licensing synchronized online via Gmail.",
   pricing: [
     {
       id: "trial",
@@ -78,9 +78,9 @@ window.NTB_CONFIG = {
       ctaLabel: "Đăng ký dùng thử ngay",
       ctaLabel_en: "Start Free Trial",
       prices: {
-        monthly: { amount: "0đ", amount_en: "Free", unit: "/ 14 ngày", unit_en: "/ 14 days", note: "Tự kích hoạt tức thì", note_en: "Instant activation" },
-        yearly: { amount: "0đ", amount_en: "Free", unit: "/ 14 ngày", unit_en: "/ 14 days", note: "Tự kích hoạt tức thì", note_en: "Instant activation" },
-        perpetual: { amount: "0đ", amount_en: "Free", unit: "/ 14 ngày", unit_en: "/ 14 days", note: "Tự kích hoạt tức thì", note_en: "Instant activation" }
+        monthly: { amount: "0đ", amount_en: "$0", unit: "/ 14 ngày", unit_en: "/ 14 days", note: "Tự kích hoạt tức thì", note_en: "Instant activation" },
+        yearly: { amount: "0đ", amount_en: "$0", unit: "/ 14 ngày", unit_en: "/ 14 days", note: "Tự kích hoạt tức thì", note_en: "Instant activation" },
+        perpetual: { amount: "0đ", amount_en: "$0", unit: "/ 14 ngày", unit_en: "/ 14 days", note: "Tự kích hoạt tức thì", note_en: "Instant activation" }
       },
       features: [
         "Mở khóa dùng thử toàn bộ NTB TOOLS Revit",
@@ -108,9 +108,9 @@ window.NTB_CONFIG = {
       ctaLabel: "Đăng ký gói Revit",
       ctaLabel_en: "Order Revit Plan",
       prices: {
-        monthly: { amount: "199.000đ", amount_en: "199k VND", unit: "/ tháng", unit_en: "/ month", note: "Linh hoạt theo dự án", note_en: "Flexible per project" },
-        yearly: { amount: "1.490.000đ", amount_en: "1,490k VND", unit: "/ năm", unit_en: "/ year", note: "Tiết kiệm 38% (~124k/tháng)", note_en: "Save 38% (~124k/mo)" },
-        perpetual: { amount: "3.490.000đ", amount_en: "3,490k VND", unit: "/ vĩnh viễn", unit_en: "/ lifetime", note: "Cập nhật miễn phí dòng V1", note_en: "Free V1 minor updates" }
+        monthly: { amount: "199.000đ", amount_en: "$8", unit: "/ tháng", unit_en: "/ month", note: "Linh hoạt theo dự án", note_en: "Flexible per project" },
+        yearly: { amount: "1.490.000đ", amount_en: "$59", unit: "/ năm", unit_en: "/ year", note: "Tiết kiệm 38% (~124k/tháng)", note_en: "Save 38% (~$4.9/mo)" },
+        perpetual: { amount: "3.490.000đ", amount_en: "$139", unit: "/ vĩnh viễn", unit_en: "/ lifetime", note: "Cập nhật miễn phí dòng V1", note_en: "Free V1 minor updates" }
       },
       features: [
         "Trọn bộ 35+ lệnh NTB TOOLS trên 1 Ribbon",
@@ -138,9 +138,9 @@ window.NTB_CONFIG = {
       ctaLabel: "Chọn gói Pro Combo",
       ctaLabel_en: "Choose Pro Combo",
       prices: {
-        monthly: { amount: "299.000đ", amount_en: "299k VND", unit: "/ tháng", unit_en: "/ month", note: "Tối ưu cho kỹ sư đa phần mềm", note_en: "Best for multi-BIM workflows" },
-        yearly: { amount: "2.190.000đ", amount_en: "2,190k VND", unit: "/ năm", unit_en: "/ year", note: "Tiết kiệm 39% (~182k/tháng)", note_en: "Save 39% (~182k/mo)" },
-        perpetual: { amount: "4.990.000đ", amount_en: "4,990k VND", unit: "/ vĩnh viễn", unit_en: "/ lifetime", note: "Bao gồm Revit + AI Hub trọn gói", note_en: "Includes Revit + AI Hub" }
+        monthly: { amount: "299.000đ", amount_en: "$12", unit: "/ tháng", unit_en: "/ month", note: "Tối ưu cho kỹ sư đa phần mềm", note_en: "Best for multi-BIM workflows" },
+        yearly: { amount: "2.190.000đ", amount_en: "$88", unit: "/ năm", unit_en: "/ year", note: "Tiết kiệm 39% (~182k/tháng)", note_en: "Save 39% (~$7.3/mo)" },
+        perpetual: { amount: "4.990.000đ", amount_en: "$199", unit: "/ vĩnh viễn", unit_en: "/ lifetime", note: "Bao gồm Revit + AI Hub trọn gói", note_en: "Includes Revit + AI Hub" }
       },
       features: [
         "Bao gồm toàn bộ tính năng gói NTB Revit",
