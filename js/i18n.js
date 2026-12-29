@@ -3,8 +3,8 @@
  */
 window.NTB_I18N = {
   vi: {
-    pageTitle: "NTB TOOLS | PHẦN MỀM TỰ ĐỘNG HÓA KẾT CẤU & AI BIM (REVIT 2020–2027)",
-    pageDesc: "NTB TOOLS — Bộ 39 công cụ tự động hóa kết cấu Revit 2020–2027, đồng bộ SAP2000/ETABS, liên kết thép, cốt thép BTCT, thống kê BBS và NTB AI Connector Hub.",
+    pageTitle: "NTB TOOLS | Phần mềm Kết cấu Revit, AI BIM & Tư vấn Thiết kế / Gia công Thép — Nguyễn Thành Bình",
+    pageDesc: "NTB TOOLS (tác giả Nguyễn Thành Bình): Bộ 39 công cụ tự động hóa kết cấu Revit 2020–2027, đồng bộ SAP2000/ETABS, liên kết thép Auto-Fit, cốt thép 3D, NTB AI Connector Hub; dịch vụ gia công kết cấu thép & tư vấn thiết kế BIM công trình BTCT, nhà công nghiệp, nhà xưởng.",
     liveBadge: "THÔNG BÁO",
     navHome: "Trang chủ",
     navTools: "NTB TOOLS ▾",
@@ -151,6 +151,7 @@ window.NTB_I18N = {
     errNeedOtpFields: "Nhập đủ Gmail, mã OTP và mật khẩu mới.",
 
     ftDesc: "NTB TOOLS – Phần mềm tự động hóa tính toán & triển khai bản vẽ kết cấu Revit / AutoCAD (2020–2027).",
+    ftAuthor: "Tác giả: Nguyễn Thành Bình (Kỹ sư Kết cấu & BIM)",
     ftHotline: "Hotline: 0393 425 871 (Mr. Bình)",
     ftCatTitle: "Danh Mục",
     ftCatHome: "› Trang chủ",
@@ -169,8 +170,8 @@ window.NTB_I18N = {
   },
 
   en: {
-    pageTitle: "NTB TOOLS | STRUCTURAL BIM AUTOMATION & AI HUB (REVIT 2020–2027)",
-    pageDesc: "NTB TOOLS — 39 structural automation tools for Revit 2020–2027, 2-way SAP2000/ETABS sync, Auto-Fit steel connections, 3D RC rebar, BBS schedules & NTB AI Connector Hub.",
+    pageTitle: "NTB TOOLS | Structural Revit Automation, AI BIM Hub & Engineering Consultant — Nguyen Thanh Binh",
+    pageDesc: "NTB TOOLS (by Nguyen Thanh Binh / structural0110): 39 structural automation tools for Revit 2020–2027, 2-way SAP2000/ETABS sync, Auto-Fit steel connections, 3D RC rebar, NTB AI Connector Hub; steel structure fabrication & BIM consultancy for RC, industrial & factory buildings.",
     liveBadge: "NOTICE",
     navHome: "Home",
     navTools: "NTB TOOLS ▾",
@@ -317,6 +318,7 @@ window.NTB_I18N = {
     errNeedOtpFields: "Please enter Gmail, 6-digit OTP, and a new password.",
 
     ftDesc: "NTB TOOLS – Structural BIM automation and Revit / AutoCAD deliverables software (2020–2027).",
+    ftAuthor: "Author: Nguyen Thanh Binh (Structural & BIM Engineer)",
     ftHotline: "Hotline: +84 393 425 871 (Mr. Binh)",
     ftCatTitle: "Navigation",
     ftCatHome: "› Home",
