@@ -21,7 +21,7 @@
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
-  const validViews = ["overview", "tools", "pricing", "downloads", "tutorials", "contact", "account"];
+  const validViews = ["overview", "tools", "consultant", "pricing", "downloads", "tutorials", "contact", "account"];
 
   const t = (key) => (I18N[state.lang] && I18N[state.lang][key]) || I18N.vi[key] || key;
   const pick = (obj, field) => (state.lang === "en" && obj[`${field}_en`] !== undefined ? obj[`${field}_en`] : obj[field]);
