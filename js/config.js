@@ -46,6 +46,7 @@ window.NTB_CONFIG = {
       sizeLabel: "36.00 MB",
       sha256: "28C489AB85FFE6694D6C3AC699C8D773603BE9AADAA3A8CB07A87883752A88DF",
       url: "downloads/NTB_AI_Connector_2020_2027_Setup.exe",
+      previewImg: "assets/hero/hub_screenshot.png",
       notes: "NTB AI Connector Hub V1: Kết nối Claude Desktop & Antigravity ↔ Revit, AutoCAD, SAP2000 & ETABS. Tự động nạp add-in 2020–2027.",
       notes_en: "NTB AI Connector Hub V1: Connects Claude Desktop & Antigravity ↔ Revit, AutoCAD, SAP2000 & ETABS. Auto-loads 2020–2027 plugins."
     }

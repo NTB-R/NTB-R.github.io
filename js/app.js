@@ -206,7 +206,7 @@
       : `<div class="api-alert error" style="grid-column:1/-1;">${esc(t("noTutMatch"))} "${esc(state.tutSearch)}".</div>`;
   }
 
-  function openDetailModal({ title, subtitle, badge, icon, steps, youtubeUrl }) {
+  function openDetailModal({ title, subtitle, badge, icon, steps, youtubeUrl, previewImg }) {
     const yt = ytEmbed(youtubeUrl);
     $("#detailModalBody").innerHTML = `
       <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;padding-right:28px;">
@@ -216,7 +216,7 @@
           <h3 style="margin:0;font-size:18px;color:#222;">${esc(title)}</h3>
         </div>
       </div>
-      ${yt ? `<iframe class="yt-frame" src="${esc(yt)}" allow="autoplay; encrypted-media" allowfullscreen></iframe>` : ""}
+      ${yt ? `<iframe class="yt-frame" src="${esc(yt)}" allow="autoplay; encrypted-media" allowfullscreen></iframe>` : (previewImg ? `<div class="modal-preview"><img src="${esc(previewImg)}" alt="${esc(title)}" /></div>` : "")}
       <p style="margin:0 0 12px;color:#475569;font-size:13.5px;">${esc(subtitle)}</p>
       <strong style="font-size:12px;color:#1f5fa8;">${esc(t("modalStepsTitle"))}</strong>
       <ol class="modal-steps">${(steps || []).map(s => `<li>${esc(s)}</li>`).join("")}</ol>
@@ -289,6 +289,7 @@
               <div class="dl-meta">${esc(t("dlVerPrefix"))} ${esc(ver)} • ${esc(fb.sizeLabel)}</div>
             </div>
           </div>
+          ${fb.previewImg ? `<div class="dl-preview"><img src="${esc(fb.previewImg)}" alt="${esc(title)}" /></div>` : ""}
           <p>${esc(notes)}</p>
           ${fb.sha256 ? `<div class="dl-sha" title="${esc(t("shaTitle"))}">SHA-256: ${esc(fb.sha256)}</div>` : ""}
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
@@ -491,7 +492,8 @@
           badge: tool.enName,
           icon: tool.icon,
           steps: guide ? pick(guide, "steps") : [t("modalDefaultStep")],
-          youtubeUrl: guide?.youtubeUrl || ""
+          youtubeUrl: guide?.youtubeUrl || "",
+          previewImg: guide?.previewImg || ""
         });
         return;
       }
@@ -506,7 +508,8 @@
             badge: pick(g, "badge"),
             icon: g.icon,
             steps: pick(g, "steps"),
-            youtubeUrl: g.youtubeUrl
+            youtubeUrl: g.youtubeUrl,
+            previewImg: g.previewImg || ""
           });
         }
         return;

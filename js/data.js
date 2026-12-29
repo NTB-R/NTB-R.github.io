@@ -264,6 +264,7 @@ window.NTB_DATA = {
       subtitle: "Điều khiển đa phần mềm bằng tiếng Việt qua Claude / Antigravity.",
       subtitle_en: "Control BIM & structural software using natural prompts in Claude / Antigravity.",
       icon: "assets/icons/McpServer.png",
+      previewImg: "assets/hero/hub_screenshot.png",
       youtubeUrl: "",
       steps: [
         "Tắt Revit/AutoCAD/SAP rồi cài NTB_AI_Connector_2020_2027_Setup.exe.",
