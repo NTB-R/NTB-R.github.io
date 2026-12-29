@@ -581,6 +581,7 @@ main { flex: 1; }
   display: grid;
   place-items: center;
 }
+.consult-info { flex: 1; }
 .consult-info h3 {
   margin: 0 0 10px;
   font-size: 17px;
@@ -603,6 +604,20 @@ main { flex: 1; }
   content: "✓ ";
   color: var(--blue);
   font-weight: 800;
+}
+.consult-thumb {
+  width: 320px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  background: #0d1b2a;
+}
+.consult-thumb img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 .consult-actions-bar {
   display: flex;
@@ -816,6 +831,7 @@ input:focus, select:focus { border-color: var(--blue); }
 }
 @media (max-width: 780px) {
   .consult-item { flex-direction: column; gap: 10px; }
+  .consult-thumb { width: 100%; }
 }
 @media (max-width: 680px) {
   .hero-slider { height: 400px; }
