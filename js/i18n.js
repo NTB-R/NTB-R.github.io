@@ -56,13 +56,13 @@ window.NTB_I18N = {
     srv2Title: "NTB AI Connector Hub",
     srv2Desc: "Cài 1 lần tự nạp cho Revit & AutoCAD 2020–2027, điều phối AI qua cổng 8085.",
     srv3Title: "CONSULTANT KẾT CẤU",
-    srv3Desc: "Gia công kết cấu thép & tư vấn thiết kế BIM công trình BTCT, nhà công nghiệp, nhà xưởng.",
+    srv3Desc: "Tư vấn thiết kế BIM công trình BTCT, nhà công nghiệp, nhà xưởng & gia công kết cấu thép.",
 
     guidesHeading: "HƯỚNG DẪN SỬ DỤNG",
     btnAllGuides: "XEM TẤT CẢ 11 HƯỚNG DẪN →",
 
     consultHeading: "DỊCH VỤ CONSULTANT KẾT CẤU",
-    consultSub: "Gia công kết cấu thép và tư vấn thiết kế BIM công trình BTCT, nhà công nghiệp & nhà xưởng.",
+    consultSub: "Tư vấn thiết kế BIM công trình BTCT, nhà công nghiệp, nhà xưởng và gia công kết cấu thép.",
     con1Title: "Gia công Kết cấu Thép",
     con1b1: "Gia công chế tạo kết cấu thép tiền chế (PEB), khung kèo I vát, dầm cầu trục &amp; kết cấu phụ.",
     con1b2: "Triển khai bản vẽ chế tạo chi tiết (Shop Drawings), bản mã, sườn tăng cường &amp; tổ hợp cấu kiện.",
@@ -223,13 +223,13 @@ window.NTB_I18N = {
     srv2Title: "NTB AI Connector Hub",
     srv2Desc: "One installer auto-loads Revit & AutoCAD 2020–2027 plugins and MCP Hub (port 8085).",
     srv3Title: "STRUCTURAL CONSULTANT",
-    srv3Desc: "Steel structure fabrication & BIM structural design for RC, industrial and factory buildings.",
+    srv3Desc: "BIM structural design for RC, industrial & factory buildings and steel structure fabrication.",
 
     guidesHeading: "QUICK USER GUIDES",
     btnAllGuides: "VIEW ALL 11 GUIDES →",
 
     consultHeading: "STRUCTURAL ENGINEERING CONSULTANT",
-    consultSub: "Steel structure fabrication and BIM structural design consultancy for RC, industrial & factory projects.",
+    consultSub: "BIM structural design consultancy for RC, industrial & factory projects and steel structure fabrication.",
     con1Title: "Steel Structure Fabrication",
     con1b1: "Fabrication of Pre-Engineered Steel Buildings (PEB), tapered I-frames, crane girders &amp; steel members.",
     con1b2: "Detailed fabrication Shop Drawings, gusset plates, stiffeners &amp; assembly detailing.",
