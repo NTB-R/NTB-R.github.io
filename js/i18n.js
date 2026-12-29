@@ -80,6 +80,7 @@ window.NTB_I18N = {
     conBtnZalo: "💬 Nhận báo giá / Tư vấn qua Zalo",
     conBtnEmail: "✉️ Gửi hồ sơ mời thầu qua Email",
     conBtnCustom: "🛠 Đặt viết Tool BIM cho Công ty",
+    conBtnLinkedin: "🔗 Hồ sơ LinkedIn",
     toolsHeading: "KHO 39 CÔNG CỤ NTB TOOLS",
     toolsSub: "Đầy đủ các lệnh trên thanh Ribbon Revit 2020–2027. Bấm vào từng công cụ để xem hướng dẫn nhanh.",
     toolSearchPh: "Tìm nhanh (vd: Base Plate, Rebar, CSI Sync…)",
@@ -116,6 +117,7 @@ window.NTB_I18N = {
     contactVer: "Hỗ trợ phiên bản: Autodesk Revit &amp; AutoCAD <strong>2020 – 2027</strong>",
     btnChatZalo: "💬 Chat Zalo ngay",
     btnRegTrial: "Đăng ký dùng thử 14 ngày",
+    btnLinkedIn: "🔗 LinkedIn: structural0110",
 
     accHeading: "TÀI KHOẢN & QUẢN LÝ LICENSE",
     accSub: "Kết nối trực tiếp Google Sheet: kích hoạt dùng thử 14 ngày, tra cứu hạn & đổi mật khẩu OTP.",
@@ -251,6 +253,7 @@ window.NTB_I18N = {
     conBtnZalo: "💬 Request Quote / Consult via Zalo",
     conBtnEmail: "✉️ Send Project Brief via Email",
     conBtnCustom: "🛠 Custom Company BIM Tools",
+    conBtnLinkedin: "🔗 LinkedIn Profile",
     toolsHeading: "NTB TOOLS — 39 TOOLS CATALOG",
     toolsSub: "Every command on the Revit 2020–2027 Ribbon. Click any tool to view step-by-step instructions.",
     toolSearchPh: "Search tools (e.g. Base Plate, Rebar, CSI Sync…)",
@@ -287,6 +290,7 @@ window.NTB_I18N = {
     contactVer: "Supported Versions: Autodesk Revit &amp; AutoCAD <strong>2020 – 2027</strong>",
     btnChatZalo: "💬 Chat on Zalo",
     btnRegTrial: "Start 14-Day Free Trial",
+    btnLinkedIn: "🔗 LinkedIn: structural0110",
 
     accHeading: "ACCOUNT & LICENSE MANAGER",
     accSub: "Live Google Sheet integration: activate 14-day free trial, check status & reset password via OTP.",

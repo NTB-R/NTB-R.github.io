@@ -25,6 +25,7 @@ window.NTB_CONFIG = {
     phone: "0393425871",
     phoneDisplay: "0393 425 871",
     zaloUrl: "https://zalo.me/0393425871",
+    linkedinUrl: "https://www.linkedin.com/in/structural0110/",
     email: "nguyenthanhbinhthu3110@gmail.com"
   },
 
