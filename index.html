@@ -20,73 +20,77 @@
 <body>
   <!-- TOP SLIM LIVE ANNOUNCEMENT STRIP -->
   <div class="live-strip" aria-label="Thông báo trực tiếp">
-    <div class="live-badge"><span class="live-dot"></span><span>THÔNG BÁO</span></div>
+    <div class="live-badge"><span class="live-dot"></span><span data-i18n="liveBadge">THÔNG BÁO</span></div>
     <div class="ticker-track">
       <div class="ticker-content" id="tickerContent"></div>
     </div>
   </div>
 
-  <!-- HEADER GIỐNG DCEJSC.COM (NỀN XANH #1F5FA8 + MENU NGANG TRẮNG + NÚT ĐĂNG NHẬP) -->
+  <!-- HEADER GIỐNG DCEJSC.COM (NỀN XANH #1F5FA8 + MENU NGANG TRẮNG + VI/EN + ĐĂNG NHẬP) -->
   <header class="header1">
     <div class="wrap_header">
       <a href="#overview" class="logo" data-nav="overview">
         <div class="logo-box"><img src="assets/logo/ntb_logo.png" alt="NTB TOOLS" /></div>
       </a>
 
-      <nav class="wrap_menu" aria-label="Menu chính">
+      <nav class="wrap_menu" aria-label="Main Navigation">
         <ul class="main_menu">
-          <li><a href="#overview" class="active" data-nav="overview">Trang chủ</a></li>
+          <li><a href="#overview" class="active" data-nav="overview" data-i18n="navHome">Trang chủ</a></li>
           <li class="has-sub">
-            <a href="#tools" data-nav="tools">NTB TOOLS ▾</a>
+            <a href="#tools" data-nav="tools" data-i18n="navTools">NTB TOOLS ▾</a>
             <ul class="sub_menu">
-              <li><a href="#tools" data-goto="tools" data-tool-cat="all">› Kho 39 Công cụ Revit</a></li>
-              <li><a href="#tools" data-goto="tools" data-tool-cat="model">› Dựng mô hình &amp; CSI Sync</a></li>
-              <li><a href="#tools" data-goto="tools" data-tool-cat="steel">› 10+ Liên kết kết cấu thép</a></li>
-              <li><a href="#tools" data-goto="tools" data-tool-cat="rebar">› Cốt thép BTCT 3D</a></li>
-              <li><a href="#tools" data-goto="tools" data-tool-cat="drafting">› Mark • Dim • BBS • DWG</a></li>
-              <li><a href="#tools" data-goto="tools" data-tool-cat="utils">› NTB AI Connector Hub</a></li>
+              <li><a href="#tools" data-goto="tools" data-tool-cat="all" data-i18n="subAll">› Kho 39 Công cụ Revit</a></li>
+              <li><a href="#tools" data-goto="tools" data-tool-cat="model" data-i18n="subModel">› Dựng mô hình &amp; CSI Sync</a></li>
+              <li><a href="#tools" data-goto="tools" data-tool-cat="steel" data-i18n="subSteel">› 10+ Liên kết kết cấu thép</a></li>
+              <li><a href="#tools" data-goto="tools" data-tool-cat="rebar" data-i18n="subRebar">› Cốt thép BTCT 3D</a></li>
+              <li><a href="#tools" data-goto="tools" data-tool-cat="drafting" data-i18n="subDrafting">› Mark • Dim • BBS • DWG</a></li>
+              <li><a href="#tools" data-goto="tools" data-tool-cat="utils" data-i18n="subAi">› NTB AI Connector Hub</a></li>
             </ul>
           </li>
-          <li><a href="#pricing" data-nav="pricing">Bảng giá</a></li>
-          <li><a href="#downloads" data-nav="downloads">Download</a></li>
-          <li><a href="#tutorials" data-nav="tutorials">Hướng dẫn</a></li>
-          <li><a href="#contact" data-nav="contact">Liên hệ</a></li>
+          <li><a href="#pricing" data-nav="pricing" data-i18n="navPricing">Bảng giá</a></li>
+          <li><a href="#downloads" data-nav="downloads" data-i18n="navDownloads">Download</a></li>
+          <li><a href="#tutorials" data-nav="tutorials" data-i18n="navTutorials">Hướng dẫn</a></li>
+          <li><a href="#contact" data-nav="contact" data-i18n="navContact">Liên hệ</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <div class="sing-up-button">
-          <a href="#account" data-goto="account" data-account-tab="register">Đăng Nhập</a>
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Language switch">
+          <button type="button" class="active" data-lang="vi">VI</button>
+          <button type="button" data-lang="en">EN</button>
         </div>
-        <button class="hamburger" id="btnMobileMenu" aria-label="Mở menu">☰</button>
+        <div class="sing-up-button">
+          <a href="#account" data-goto="account" data-account-tab="register" data-i18n="btnSignIn">Đăng Nhập</a>
+        </div>
+        <button class="hamburger" id="btnMobileMenu" aria-label="Toggle Menu">☰</button>
       </div>
     </div>
 
     <!-- Mobile Dropdown Menu -->
     <div class="mobile-menu" id="mobileMenu">
-      <a href="#overview" data-nav="overview">Trang chủ</a>
-      <a href="#tools" data-nav="tools">NTB TOOLS (39 Công cụ)</a>
-      <a href="#pricing" data-nav="pricing">Bảng giá</a>
-      <a href="#downloads" data-nav="downloads">Download</a>
-      <a href="#tutorials" data-nav="tutorials">Hướng dẫn</a>
-      <a href="#contact" data-nav="contact">Liên hệ</a>
-      <a href="#account" data-goto="account" data-account-tab="register">Đăng Nhập / Dùng thử 14 ngày</a>
+      <a href="#overview" data-nav="overview" data-i18n="navHome">Trang chủ</a>
+      <a href="#tools" data-nav="tools" data-i18n="mobTools">NTB TOOLS (39 Công cụ)</a>
+      <a href="#pricing" data-nav="pricing" data-i18n="navPricing">Bảng giá</a>
+      <a href="#downloads" data-nav="downloads" data-i18n="navDownloads">Download</a>
+      <a href="#tutorials" data-nav="tutorials" data-i18n="navTutorials">Hướng dẫn</a>
+      <a href="#contact" data-nav="contact" data-i18n="navContact">Liên hệ</a>
+      <a href="#account" data-goto="account" data-account-tab="register" data-i18n="mobSignIn">Đăng Nhập / Dùng thử 14 ngày</a>
     </div>
   </header>
 
   <main>
-    <!-- ==================== VIEW 1: TRANG CHỦ (BỐ CỤC CHUẨN DCEJSC.COM) ==================== -->
+    <!-- ==================== VIEW 1: TRANG CHỦ ==================== -->
     <section class="view active" id="view-overview">
-      <!-- 1. HERO SLIDER BANNER (2 SLIDES NHƯ DCEJSC.COM) -->
+      <!-- 1. HERO SLIDER BANNER (2 SLIDES) -->
       <div class="hero-slider">
         <div class="hero-slide active" style="background-image:url('assets/hero/hero_01_overview.jpg')">
           <div class="hero-overlay"></div>
           <div class="hero-inner">
             <h2 class="hero-brand" id="heroSlideTitle">NTB TOOLS</h2>
-            <p class="hero-sub">PHẦN MỀM TỰ ĐỘNG HÓA TÍNH TOÁN &amp; TRIỂN KHAI KẾT CẤU REVIT (2020–2027)</p>
+            <p class="hero-sub" data-i18n="heroSub1">PHẦN MỀM TỰ ĐỘNG HÓA TÍNH TOÁN &amp; TRIỂN KHAI KẾT CẤU REVIT (2020–2027)</p>
             <div class="hero-btns">
-              <button class="btn-white-pill" data-goto="pricing">ĐẶT MUA</button>
-              <button class="btn-outline-white-pill" data-goto="account" data-account-tab="register">DÙNG THỬ 14 NGÀY</button>
+              <button class="btn-white-pill" data-goto="pricing" data-i18n="heroBuy">ĐẶT MUA</button>
+              <button class="btn-outline-white-pill" data-goto="account" data-account-tab="register" data-i18n="heroTrial">DÙNG THỬ 14 NGÀY</button>
             </div>
           </div>
         </div>
@@ -94,37 +98,37 @@
           <div class="hero-overlay"></div>
           <div class="hero-inner">
             <h2 class="hero-brand">NTB AI HUB</h2>
-            <p class="hero-sub">KẾT NỐI TRỰC TIẾP CLAUDE &amp; ANTIGRAVITY ↔ REVIT • AUTOCAD • SAP2000 / ETABS</p>
+            <p class="hero-sub" data-i18n="heroSub2">KẾT NỐI TRỰC TIẾP CLAUDE &amp; ANTIGRAVITY ↔ REVIT • AUTOCAD • SAP2000 / ETABS</p>
             <div class="hero-btns">
-              <button class="btn-white-pill" data-goto="account" data-account-tab="register">TẠO TÀI KHOẢN</button>
-              <button class="btn-outline-white-pill" data-goto="downloads">TẢI BỘ CÀI</button>
+              <button class="btn-white-pill" data-goto="account" data-account-tab="register" data-i18n="heroCreateAcc">TẠO TÀI KHOẢN</button>
+              <button class="btn-outline-white-pill" data-goto="downloads" data-i18n="heroGetSetup">TẢI BỘ CÀI</button>
             </div>
           </div>
         </div>
-        <button class="slide-nav prev" id="btnPrevSlide" aria-label="Slide trước">‹</button>
-        <button class="slide-nav next" id="btnNextSlide" aria-label="Slide sau">›</button>
+        <button class="slide-nav prev" id="btnPrevSlide" aria-label="Previous slide">‹</button>
+        <button class="slide-nav next" id="btnNextSlide" aria-label="Next slide">›</button>
         <div class="slide-dots">
           <button class="active" data-slide="0" aria-label="Slide 1"></button>
           <button data-slide="1" aria-label="Slide 2"></button>
         </div>
       </div>
 
-      <!-- 2. DẢI THÔNG SỐ TIN DÙNG (NỀN #F4F8FB NHƯ .sp-section) -->
+      <!-- 2. DẢI THÔNG SỐ TIN DÙNG -->
       <div class="sp-section">
         <div class="sp-inner">
-          <h3 class="sp-title">Hệ sinh thái công cụ cho kỹ sư kết cấu Việt Nam</h3>
-          <p class="sp-sub">Đồng bộ quy trình từ tính toán SAP2000/ETABS đến triển khai bản vẽ Revit &amp; AutoCAD</p>
+          <h3 class="sp-title" data-i18n="spTitle">Hệ sinh thái công cụ cho kỹ sư kết cấu Việt Nam</h3>
+          <p class="sp-sub" data-i18n="spSub">Đồng bộ quy trình từ tính toán SAP2000/ETABS đến triển khai bản vẽ Revit &amp; AutoCAD</p>
           <div class="sp-counters">
-            <div class="sp-counter"><span class="sp-num">39+</span><span class="sp-label">Công cụ trên 1 Ribbon</span></div>
-            <div class="sp-counter"><span class="sp-num">2020–27</span><span class="sp-label">Hỗ trợ Revit &amp; CAD</span></div>
-            <div class="sp-counter"><span class="sp-num">10+</span><span class="sp-label">Liên kết thép Auto-Fit</span></div>
-            <div class="sp-counter"><span class="sp-num">2 Chiều</span><span class="sp-label">Đồng bộ SAP &amp; ETABS</span></div>
-            <div class="sp-counter"><span class="sp-num">14 Ngày</span><span class="sp-label">Dùng thử miễn phí</span></div>
+            <div class="sp-counter"><span class="sp-num">39+</span><span class="sp-label" data-i18n="spLabel1">Công cụ trên 1 Ribbon</span></div>
+            <div class="sp-counter"><span class="sp-num">2020–27</span><span class="sp-label" data-i18n="spLabel2">Hỗ trợ Revit &amp; CAD</span></div>
+            <div class="sp-counter"><span class="sp-num">10+</span><span class="sp-label" data-i18n="spLabel3">Liên kết thép Auto-Fit</span></div>
+            <div class="sp-counter"><span class="sp-num" data-i18n="spNum4">2 Chiều</span><span class="sp-label" data-i18n="spLabel4">Đồng bộ SAP &amp; ETABS</span></div>
+            <div class="sp-counter"><span class="sp-num" data-i18n="spNum5">14 Ngày</span><span class="sp-label" data-i18n="spLabel5">Dùng thử miễn phí</span></div>
           </div>
         </div>
       </div>
 
-      <!-- 3. GIỚI THIỆU SẢN PHẨM 2 CỘT (NỀN TRẮNG + DẤU TICK XANH NHƯ DCEJSC.COM) -->
+      <!-- 3. GIỚI THIỆU SẢN PHẨM 2 CỘT -->
       <div class="sec-white">
         <div class="container">
           <div class="showcase-grid">
@@ -132,68 +136,68 @@
               <img src="assets/hero/hero_02_model_sync.jpg" alt="NTB TOOLS Revit & SAP/ETABS" />
               <div class="visual-caption">
                 <strong>NTB TOOLS &amp; AI CONNECTOR HUB</strong>
-                <span>Bấm xem trọn bộ 39 công cụ →</span>
+                <span data-i18n="visualSub">Bấm xem trọn bộ 39 công cụ →</span>
               </div>
             </div>
 
             <div class="showcase-info">
               <div class="sec-title center-left">
                 <h2 class="title-main">NTB TOOLS</h2>
-                <p class="title-sub">Phần mềm hỗ trợ dựng mô hình, đồng bộ nội lực &amp; triển khai bản vẽ kết cấu chuyên nghiệp</p>
+                <p class="title-sub" data-i18n="showSub">Phần mềm hỗ trợ dựng mô hình, đồng bộ nội lực &amp; triển khai bản vẽ kết cấu chuyên nghiệp</p>
               </div>
               <ul class="check-list">
-                <li><span class="chk-icon">✓</span>Hỗ trợ tạo Grids &amp; Levels kiểu ETABS, dựng nhà thép tiền chế &amp; đài cọc nhanh</li>
-                <li><span class="chk-icon">✓</span>Đồng bộ 2 chiều Revit ↔ SAP2000 / ETABS, tự tạo family tiết diện mới</li>
-                <li><span class="chk-icon">✓</span>10+ liên kết thép Auto-Fit (Base Plate, nách kèo, đỉnh kèo, nối dầm/cột, hàn)</li>
-                <li><span class="chk-icon">✓</span>Cốt thép 3D Dầm, Móng đơn, Đài cọc, Vách kèm Preview 2D, thống kê BBS theo Mark &amp; xuất 1 DWG</li>
-                <li><span class="chk-icon">✓</span>NTB AI Connector Hub: kết nối Claude Desktop &amp; Antigravity điều khiển BIM bằng tiếng Việt</li>
+                <li data-i18n-html="chk1"><span class="chk-icon">✓</span>Hỗ trợ tạo Grids &amp; Levels kiểu ETABS, dựng nhà thép tiền chế &amp; đài cọc nhanh</li>
+                <li data-i18n-html="chk2"><span class="chk-icon">✓</span>Đồng bộ 2 chiều Revit ↔ SAP2000 / ETABS, tự tạo family tiết diện mới</li>
+                <li data-i18n-html="chk3"><span class="chk-icon">✓</span>10+ liên kết thép Auto-Fit (Base Plate, nách kèo, đỉnh kèo, nối dầm/cột, hàn)</li>
+                <li data-i18n-html="chk4"><span class="chk-icon">✓</span>Cốt thép 3D Dầm, Móng đơn, Đài cọc, Vách kèm Preview 2D, thống kê BBS theo Mark &amp; xuất 1 DWG</li>
+                <li data-i18n-html="chk5"><span class="chk-icon">✓</span>NTB AI Connector Hub: kết nối Claude Desktop &amp; Antigravity điều khiển BIM bằng tiếng Việt</li>
               </ul>
               <div class="showcase-btns">
-                <button class="btn-dce-outline" data-goto="tools">CHI TIẾT</button>
-                <button class="btn-dce-solid" data-goto="pricing">BẢNG GIÁ</button>
+                <button class="btn-dce-outline" data-goto="tools" data-i18n="btnDetails">CHI TIẾT</button>
+                <button class="btn-dce-solid" data-goto="pricing" data-i18n="btnPricing">BẢNG GIÁ</button>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- 4. DỊCH VỤ NỔI BẬT (NỀN XÁM #F2F2F2 GIỐNG .bg5 DCEJSC.COM) -->
+      <!-- 4. GIẢI PHÁP NỔI BẬT -->
       <div class="sec-grey">
         <div class="container">
-          <h2 class="sec-heading-center">GIẢI PHÁP NỔI BẬT</h2>
+          <h2 class="sec-heading-center" data-i18n="srvHeading">GIẢI PHÁP NỔI BẬT</h2>
           <div class="cards-3col">
             <article class="service-card" data-goto="tools">
               <div class="srv-img"><img src="assets/hero/hero_01_overview.jpg" alt="NTB TOOLS Revit" /></div>
               <div class="srv-body">
-                <h4>NTB TOOLS cho Revit</h4>
-                <p>39 tiện ích kết cấu trọn gói từ mô hình, liên kết thép, cốt thép đến xuất CAD.</p>
+                <h4 data-i18n="srv1Title">NTB TOOLS cho Revit</h4>
+                <p data-i18n="srv1Desc">39 tiện ích kết cấu trọn gói từ mô hình, liên kết thép, cốt thép đến xuất CAD.</p>
               </div>
             </article>
             <article class="service-card" data-goto="downloads">
               <div class="srv-img"><img src="assets/hero/hero_05_ai_hub.jpg" alt="NTB AI Connector Hub" /></div>
               <div class="srv-body">
-                <h4>NTB AI Connector Hub</h4>
-                <p>Cài 1 lần tự nạp cho Revit &amp; AutoCAD 2020–2027, điều phối AI qua cổng 8085.</p>
+                <h4 data-i18n="srv2Title">NTB AI Connector Hub</h4>
+                <p data-i18n="srv2Desc">Cài 1 lần tự nạp cho Revit &amp; AutoCAD 2020–2027, điều phối AI qua cổng 8085.</p>
               </div>
             </article>
             <article class="service-card" data-goto="contact">
-              <div class="srv-img"><img src="assets/hero/hero_03_steel_rebar.jpg" alt="Đóng gói theo yêu cầu" /></div>
+              <div class="srv-img"><img src="assets/hero/hero_03_steel_rebar.jpg" alt="Custom BIM Automation" /></div>
               <div class="srv-body">
-                <h4>DỊCH VỤ PHẦN MỀM KẾT CẤU</h4>
-                <p>Tùy biến thương hiệu riêng (như PECC2-CIVIL) &amp; viết tool Revit theo quy chuẩn công ty.</p>
+                <h4 data-i18n="srv3Title">DỊCH VỤ PHẦN MỀM KẾT CẤU</h4>
+                <p data-i18n="srv3Desc">Tùy biến thương hiệu riêng (như PECC2-CIVIL) &amp; viết tool Revit theo quy chuẩn công ty.</p>
               </div>
             </article>
           </div>
         </div>
       </div>
 
-      <!-- 5. HƯỚNG DẪN NHANH (NỀN TRẮNG GIỐNG BLOG/HD DCEJSC.COM) -->
+      <!-- 5. HƯỚNG DẪN NHANH -->
       <div class="sec-white">
         <div class="container">
-          <h2 class="sec-heading-center">HƯỚNG DẪN SỬ DỤNG</h2>
+          <h2 class="sec-heading-center" data-i18n="guidesHeading">HƯỚNG DẪN SỬ DỤNG</h2>
           <div class="cards-3col" id="homeGuidesPreview"></div>
           <div class="t-center" style="margin-top:24px;">
-            <button class="btn-dce-outline" data-goto="tutorials">XEM TẤT CẢ 11 HƯỚNG DẪN →</button>
+            <button class="btn-dce-outline" data-goto="tutorials" data-i18n="btnAllGuides">XEM TẤT CẢ 11 HƯỚNG DẪN →</button>
           </div>
         </div>
       </div>
@@ -204,10 +208,10 @@
       <div class="container page-pad">
         <div class="page-head">
           <div>
-            <h2>KHO 39 CÔNG CỤ NTB TOOLS</h2>
-            <p>Đầy đủ các lệnh trên thanh Ribbon Revit 2020–2027. Bấm vào từng công cụ để xem hướng dẫn nhanh.</p>
+            <h2 data-i18n="toolsHeading">KHO 39 CÔNG CỤ NTB TOOLS</h2>
+            <p data-i18n="toolsSub">Đầy đủ các lệnh trên thanh Ribbon Revit 2020–2027. Bấm vào từng công cụ để xem hướng dẫn nhanh.</p>
           </div>
-          <input type="search" class="search-box" id="toolSearchInput" placeholder="Tìm nhanh (vd: Base Plate, Rebar, CSI Sync…)" />
+          <input type="search" class="search-box" id="toolSearchInput" data-i18n-ph="toolSearchPh" placeholder="Tìm nhanh (vd: Base Plate, Rebar, CSI Sync…)" />
         </div>
         <div class="chips" id="toolCategoryChips"></div>
         <div class="tools-grid" id="toolsGrid"></div>
@@ -218,17 +222,17 @@
     <section class="view sec-grey" id="view-pricing">
       <div class="container page-pad">
         <div class="t-center" style="margin-bottom:24px;">
-          <h2 class="sec-heading-center" style="margin-bottom:8px;">BẢNG GIÁ PHẦN MỀM NTB TOOLS</h2>
+          <h2 class="sec-heading-center" style="margin-bottom:8px;" data-i18n="pricingHeading">BẢNG GIÁ PHẦN MỀM NTB TOOLS</h2>
           <p class="muted-sub" id="pricingNoteText"></p>
           <div class="seg-toggle" id="billingToggle">
-            <button data-cycle="monthly">Theo tháng</button>
-            <button class="active" data-cycle="yearly">Theo năm <span class="badge-save">-39%</span></button>
-            <button data-cycle="perpetual">Vĩnh viễn</button>
+            <button data-cycle="monthly" data-i18n="cycleMonth">Theo tháng</button>
+            <button class="active" data-cycle="yearly" data-i18n-html="cycleYear">Theo năm <span class="badge-save">-39%</span></button>
+            <button data-cycle="perpetual" data-i18n="cycleLife">Vĩnh viễn</button>
           </div>
         </div>
         <div class="pricing-grid" id="pricingGrid"></div>
 
-        <h3 class="faq-heading">Câu hỏi thường gặp</h3>
+        <h3 class="faq-heading" data-i18n="faqHeading">Câu hỏi thường gặp</h3>
         <div class="faq-list" id="faqList"></div>
       </div>
     </section>
@@ -238,19 +242,19 @@
       <div class="container page-pad">
         <div class="page-head">
           <div>
-            <h2>DOWNLOAD PHẦN MỀM (REVIT &amp; AUTOCAD 2020–2027)</h2>
-            <p>Lưu ý: Đóng Revit, AutoCAD và SAP2000/ETABS trước khi chạy file cài đặt <code>.exe</code>.</p>
+            <h2 data-i18n="dlHeading">DOWNLOAD PHẦN MỀM (REVIT &amp; AUTOCAD 2020–2027)</h2>
+            <p data-i18n-html="dlWarnHtml">Lưu ý: Đóng Revit, AutoCAD và SAP2000/ETABS trước khi chạy file cài đặt <code>.exe</code>.</p>
           </div>
-          <button class="btn-dce-outline sm" id="btnRefreshDownloads">↻ Cập nhật link từ Server</button>
+          <button class="btn-dce-outline sm" id="btnRefreshDownloads" data-i18n="btnRefreshDl">↻ Cập nhật link từ Server</button>
         </div>
         <div class="downloads-grid" id="downloadsGrid"></div>
 
         <div class="install-note-box">
-          <h4>Hướng dẫn cài đặt 3 bước</h4>
+          <h4 data-i18n="installTitle">Hướng dẫn cài đặt 3 bước</h4>
           <ol>
-            <li><strong>Tắt ứng dụng CAD/BIM:</strong> Đóng hoàn toàn Autodesk Revit, AutoCAD, SAP2000/ETABS.</li>
-            <li><strong>Tải &amp; chạy bộ cài <code>.exe</code>:</strong> Bấm tải trực tiếp trên web. Nếu trình duyệt hỏi giữ tệp hoặc Windows SmartScreen hiện cảnh báo, chọn <em>Keep (Giữ lại)</em> → <em>More info</em> → <em>Run anyway</em>, rồi tích đúng phiên bản 2020–2027 đang dùng.</li>
-            <li><strong>Đăng nhập Gmail:</strong> Mở phần mềm → đăng nhập tài khoản đã đăng ký (hoặc đăng ký dùng thử 14 ngày ngay trên web).</li>
+            <li data-i18n-html="inst1"><strong>Tắt ứng dụng CAD/BIM:</strong> Đóng hoàn toàn Autodesk Revit, AutoCAD, SAP2000/ETABS.</li>
+            <li data-i18n-html="inst2"><strong>Tải &amp; chạy bộ cài <code>.exe</code>:</strong> Bấm tải trực tiếp trên web. Nếu trình duyệt hỏi giữ tệp hoặc Windows SmartScreen hiện cảnh báo, chọn <em>Keep (Giữ lại)</em> → <em>More info</em> → <em>Run anyway</em>, rồi tích đúng phiên bản 2020–2027 đang dùng.</li>
+            <li data-i18n-html="inst3"><strong>Đăng nhập Gmail:</strong> Mở phần mềm → đăng nhập tài khoản đã đăng ký (hoặc đăng ký dùng thử 14 ngày ngay trên web).</li>
           </ol>
         </div>
       </div>
@@ -261,10 +265,10 @@
       <div class="container page-pad">
         <div class="page-head">
           <div>
-            <h2>HƯỚNG DẪN SỬ DỤNG</h2>
-            <p>Tài liệu ngắn gọn từng bước cho toàn bộ tính năng kết cấu thép, BTCT &amp; AI Hub.</p>
+            <h2 data-i18n="tutHeading">HƯỚNG DẪN SỬ DỤNG</h2>
+            <p data-i18n="tutSub">Tài liệu ngắn gọn từng bước cho toàn bộ tính năng kết cấu thép, BTCT &amp; AI Hub.</p>
           </div>
-          <input type="search" class="search-box" id="tutSearchInput" placeholder="Tìm hướng dẫn…" />
+          <input type="search" class="search-box" id="tutSearchInput" data-i18n-ph="tutSearchPh" placeholder="Tìm hướng dẫn…" />
         </div>
         <div class="chips" id="tutorialCategoryChips"></div>
         <div class="tools-grid" id="tutorialsGrid"></div>
@@ -274,77 +278,77 @@
     <!-- ==================== VIEW 6: LIÊN HỆ ==================== -->
     <section class="view sec-grey" id="view-contact">
       <div class="container page-pad">
-        <h2 class="sec-heading-center">LIÊN HỆ &amp; HỖ TRỢ KỸ THUẬT</h2>
+        <h2 class="sec-heading-center" data-i18n="contactHeading">LIÊN HỆ &amp; HỖ TRỢ KỸ THUẬT</h2>
         <div class="contact-card">
           <div>
             <div class="logo-box inline-logo"><img src="assets/logo/ntb_logo.png" alt="NTB TOOLS" /></div>
             <h3>NTB TOOLS — Structural &amp; BIM Automation</h3>
-            <p>Tác giả &amp; Hỗ trợ kỹ thuật: <strong>Nguyễn Thành Bình</strong></p>
-            <p>Hotline / Zalo: <a href="tel:0393425871" class="link-blue"><strong>0393 425 871</strong></a></p>
+            <p data-i18n-html="contactAuthor">Tác giả &amp; Hỗ trợ kỹ thuật: <strong>Nguyễn Thành Bình</strong></p>
+            <p data-i18n-html="contactHotline">Hotline / Zalo: <a href="tel:0393425871" class="link-blue"><strong>0393 425 871</strong></a></p>
             <p>Email: <a href="mailto:nguyenthanhbinhthu3110@gmail.com" class="link-blue">nguyenthanhbinhthu3110@gmail.com</a></p>
-            <p>Hỗ trợ phiên bản: Autodesk Revit &amp; AutoCAD <strong>2020 – 2027</strong></p>
+            <p data-i18n-html="contactVer">Hỗ trợ phiên bản: Autodesk Revit &amp; AutoCAD <strong>2020 – 2027</strong></p>
           </div>
           <div class="contact-actions">
-            <a class="btn-dce-solid" href="https://zalo.me/0393425871" target="_blank" rel="noopener">💬 Chat Zalo ngay</a>
-            <button class="btn-dce-outline" data-goto="account" data-account-tab="register">Đăng ký dùng thử 14 ngày</button>
+            <a class="btn-dce-solid" href="https://zalo.me/0393425871" target="_blank" rel="noopener" data-i18n="btnChatZalo">💬 Chat Zalo ngay</a>
+            <button class="btn-dce-outline" data-goto="account" data-account-tab="register" data-i18n="btnRegTrial">Đăng ký dùng thử 14 ngày</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== VIEW 7: ĐĂNG NHẬP / TÀI KHOẢN GOOGLE SHEET ==================== -->
+    <!-- ==================== VIEW 7: ĐĂNG NHẬP / TÀI KHOẢN ==================== -->
     <section class="view sec-grey" id="view-account">
       <div class="container page-pad">
         <div class="page-head">
           <div>
-            <h2>TÀI KHOẢN &amp; QUẢN LÝ LICENSE</h2>
-            <p>Kết nối trực tiếp Google Sheet: kích hoạt dùng thử 14 ngày, tra cứu hạn &amp; đổi mật khẩu OTP.</p>
+            <h2 data-i18n="accHeading">TÀI KHOẢN &amp; QUẢN LÝ LICENSE</h2>
+            <p data-i18n="accSub">Kết nối trực tiếp Google Sheet: kích hoạt dùng thử 14 ngày, tra cứu hạn &amp; đổi mật khẩu OTP.</p>
           </div>
-          <div class="server-pill"><span class="status-dot" id="serverStatusDot"></span><span id="serverStatusText">Đang kiểm tra…</span></div>
+          <div class="server-pill"><span class="status-dot" id="serverStatusDot"></span><span id="serverStatusText" data-i18n="srvChecking">Đang kiểm tra…</span></div>
         </div>
 
         <div class="account-box">
           <div class="sub-tabs" id="accountTabs">
-            <button class="active" data-tab="check">Tra cứu License</button>
-            <button data-tab="register">Đăng ký dùng thử 14 ngày</button>
-            <button data-tab="reset">Quên mật khẩu (OTP)</button>
+            <button class="active" data-tab="check" data-i18n="tabCheck">Tra cứu License</button>
+            <button data-tab="register" data-i18n="tabRegister">Đăng ký dùng thử 14 ngày</button>
+            <button data-tab="reset" data-i18n="tabReset">Quên mật khẩu (OTP)</button>
           </div>
 
           <div class="tab-panel active" id="panel-check">
             <form class="form-row" id="formCheckLicense">
-              <input type="email" id="checkEmail" placeholder="Nhập Gmail đã đăng ký *" required />
-              <input type="password" id="checkPassword" placeholder="Mật khẩu tài khoản *" minlength="4" required />
-              <button type="submit" class="btn-dce-solid sm" id="btnCheckSubmit">Kiểm tra</button>
+              <input type="email" id="checkEmail" data-i18n-ph="chkEmailPh" placeholder="Nhập Gmail đã đăng ký *" required />
+              <input type="password" id="checkPassword" data-i18n-ph="chkPassPh" placeholder="Mật khẩu tài khoản *" minlength="4" required />
+              <button type="submit" class="btn-dce-solid sm" id="btnCheckSubmit" data-i18n="btnCheck">Kiểm tra</button>
             </form>
             <div id="checkResults" class="license-results"></div>
           </div>
 
           <div class="tab-panel" id="panel-register">
             <form class="form-grid" id="formRegister">
-              <input type="text" id="regName" placeholder="Họ tên / Công ty *" required />
-              <input type="tel" id="regPhone" placeholder="Số điện thoại / Zalo *" required />
-              <input type="email" id="regEmail" placeholder="Gmail đăng nhập *" required />
-              <input type="password" id="regPassword" placeholder="Mật khẩu (≥ 4 ký tự) *" minlength="4" required />
+              <input type="text" id="regName" data-i18n-ph="regNamePh" placeholder="Họ tên / Công ty *" required />
+              <input type="tel" id="regPhone" data-i18n-ph="regPhonePh" placeholder="Số điện thoại / Zalo *" required />
+              <input type="email" id="regEmail" data-i18n-ph="regEmailPh" placeholder="Gmail đăng nhập *" required />
+              <input type="password" id="regPassword" data-i18n-ph="regPassPh" placeholder="Mật khẩu (≥ 4 ký tự) *" minlength="4" required />
               <div class="full chk-row">
                 <label class="chk"><input type="checkbox" id="regPkgRevit" checked /><span>NTB TOOLS Revit (2020–2027)</span></label>
                 <label class="chk"><input type="checkbox" id="regPkgConnector" /><span>NTB AI Connector Hub</span></label>
               </div>
-              <button type="submit" class="btn-dce-solid full" id="btnRegSubmit">ĐĂNG KÝ &amp; KÍCH HOẠT 14 NGÀY DÙNG THỬ</button>
+              <button type="submit" class="btn-dce-solid full" id="btnRegSubmit" data-i18n="btnRegSubmit">ĐĂNG KÝ &amp; KÍCH HOẠT 14 NGÀY DÙNG THỬ</button>
             </form>
             <div id="registerResult" class="api-alert hidden"></div>
           </div>
 
           <div class="tab-panel" id="panel-reset">
             <form class="form-grid" id="formResetOtp">
-              <input type="email" id="otpEmail" placeholder="Gmail tài khoản *" required />
+              <input type="email" id="otpEmail" data-i18n-ph="otpEmailPh" placeholder="Gmail tài khoản *" required />
               <select id="otpPackage">
-                <option value="revit">Gói NTB TOOLS Revit</option>
-                <option value="connector">Gói NTB AI Connector Hub</option>
+                <option value="revit" data-i18n="otpPkgRevit">Gói NTB TOOLS Revit</option>
+                <option value="connector" data-i18n="otpPkgConn">Gói NTB AI Connector Hub</option>
               </select>
-              <button type="button" class="btn-dce-outline sm full" id="btnSendOtp">📩 Gửi mã OTP 6 số về Gmail</button>
-              <input type="text" id="otpCode" placeholder="Mã OTP 6 số" maxlength="6" />
-              <input type="password" id="otpNewPass" placeholder="Mật khẩu mới" minlength="4" />
-              <button type="submit" class="btn-dce-solid full" id="btnResetSubmit">ĐẶT LẠI MẬT KHẨU</button>
+              <button type="button" class="btn-dce-outline sm full" id="btnSendOtp" data-i18n="btnSendOtp">📩 Gửi mã OTP 6 số về Gmail</button>
+              <input type="text" id="otpCode" data-i18n-ph="otpCodePh" placeholder="Mã OTP 6 số" maxlength="6" />
+              <input type="password" id="otpNewPass" data-i18n-ph="otpNewPassPh" placeholder="Mật khẩu mới" minlength="4" />
+              <button type="submit" class="btn-dce-solid full" id="btnResetSubmit" data-i18n="btnResetSubmit">ĐẶT LẠI MẬT KHẨU</button>
             </form>
             <div id="resetResult" class="api-alert hidden"></div>
           </div>
@@ -353,46 +357,46 @@
     </section>
   </main>
 
-  <!-- FOOTER 4 CỘT NỀN XÁM #F0F0F0 GIỐNG DCEJSC.COM -->
+  <!-- FOOTER 4 CỘT -->
   <footer class="bg6">
     <div class="footer-grid">
       <div>
         <h4>NTB TOOLS</h4>
-        <p>NTB TOOLS – Phần mềm tự động hóa tính toán &amp; triển khai bản vẽ kết cấu Revit / AutoCAD (2020–2027).</p>
-        <p><a href="tel:0393425871">Hotline: 0393 425 871 (Mr. Bình)</a></p>
+        <p data-i18n="ftDesc">NTB TOOLS – Phần mềm tự động hóa tính toán &amp; triển khai bản vẽ kết cấu Revit / AutoCAD (2020–2027).</p>
+        <p><a href="tel:0393425871" data-i18n="ftHotline">Hotline: 0393 425 871 (Mr. Bình)</a></p>
         <p><a href="mailto:nguyenthanhbinhthu3110@gmail.com">Email: nguyenthanhbinhthu3110@gmail.com</a></p>
       </div>
       <div>
-        <h4>Danh Mục</h4>
+        <h4 data-i18n="ftCatTitle">Danh Mục</h4>
         <ul>
-          <li><a href="#overview" data-nav="overview">› Trang chủ</a></li>
-          <li><a href="#tools" data-nav="tools">› NTB TOOLS (39 công cụ)</a></li>
-          <li><a href="#pricing" data-nav="pricing">› Bảng giá</a></li>
-          <li><a href="#downloads" data-nav="downloads">› Download</a></li>
+          <li><a href="#overview" data-nav="overview" data-i18n="ftCatHome">› Trang chủ</a></li>
+          <li><a href="#tools" data-nav="tools" data-i18n="ftCatTools">› NTB TOOLS (39 công cụ)</a></li>
+          <li><a href="#pricing" data-nav="pricing" data-i18n="ftCatPrice">› Bảng giá</a></li>
+          <li><a href="#downloads" data-nav="downloads" data-i18n="ftCatDl">› Download</a></li>
         </ul>
       </div>
       <div>
-        <h4>Trợ Giúp</h4>
+        <h4 data-i18n="ftHelpTitle">Trợ Giúp</h4>
         <ul>
-          <li><a href="#tutorials" data-nav="tutorials">› Hướng dẫn sử dụng</a></li>
-          <li><a href="#account" data-goto="account" data-account-tab="register">› Đăng ký dùng thử 14 ngày</a></li>
-          <li><a href="#account" data-goto="account" data-account-tab="check">› Tra cứu bản quyền</a></li>
-          <li><a href="#account" data-goto="account" data-account-tab="reset">› Quên mật khẩu OTP</a></li>
+          <li><a href="#tutorials" data-nav="tutorials" data-i18n="ftHelpTut">› Hướng dẫn sử dụng</a></li>
+          <li><a href="#account" data-goto="account" data-account-tab="register" data-i18n="ftHelpReg">› Đăng ký dùng thử 14 ngày</a></li>
+          <li><a href="#account" data-goto="account" data-account-tab="check" data-i18n="ftHelpCheck">› Tra cứu bản quyền</a></li>
+          <li><a href="#account" data-goto="account" data-account-tab="reset" data-i18n="ftHelpOtp">› Quên mật khẩu OTP</a></li>
         </ul>
       </div>
       <div>
-        <h4>Liên hệ nhanh</h4>
-        <p><a href="tel:0393425871">📞 Hotline: 0393 425 871 (Mr. Bình)</a></p>
-        <a class="btn-footer-zalo" href="https://zalo.me/0393425871" target="_blank" rel="noopener">Chat Zalo</a>
+        <h4 data-i18n="ftQuickTitle">Liên hệ nhanh</h4>
+        <p><a href="tel:0393425871" data-i18n="ftQuickPhone">📞 Hotline: 0393 425 871 (Mr. Bình)</a></p>
+        <a class="btn-footer-zalo" href="https://zalo.me/0393425871" target="_blank" rel="noopener" data-i18n="ftZaloBtn">Chat Zalo</a>
       </div>
     </div>
     <div class="footer-copy">Copyright © 2026 All rights reserved. NTB TOOLS</div>
   </footer>
 
-  <!-- MODAL CHI TIẾT CÔNG CỤ / HƯỚNG DẪN -->
+  <!-- MODAL CHI TIẾT -->
   <div class="modal-overlay" id="detailModal" aria-hidden="true">
     <div class="modal-card">
-      <button class="modal-close" id="btnCloseModal" aria-label="Đóng">✕</button>
+      <button class="modal-close" id="btnCloseModal" aria-label="Close">✕</button>
       <div id="detailModalBody"></div>
     </div>
   </div>
@@ -401,6 +405,7 @@
 
   <script src="js/config.js"></script>
   <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
