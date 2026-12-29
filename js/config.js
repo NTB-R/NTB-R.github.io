@@ -37,6 +37,7 @@ window.NTB_CONFIG = {
       sizeLabel: "35.91 MB",
       sha256: "EDD94DCE5C93A5CBF98E170A61EFF935CD8244DABB34656C4208EE85F9650A03",
       url: "downloads/NTB_Tools_Revit_2020_2027_Setup.exe",
+      previewImg: "assets/hero/revit_ribbon.jpg",
       notes: "Bản phát hành V1 hỗ trợ trọn bộ Autodesk Revit 2020 – 2027 (39 tiện ích kết cấu, liên kết thép, cốt thép, BBS & xuất DWG).",
       notes_en: "V1 release supporting full Autodesk Revit 2020 – 2027 (39 structural tools: modeling, steel connections, 3D rebar, BBS & DWG export)."
     },
