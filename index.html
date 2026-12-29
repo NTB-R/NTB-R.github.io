@@ -57,8 +57,21 @@
 
       <div class="header-actions">
         <div class="lang-switch" id="langSwitch" role="group" aria-label="Language switch">
-          <button type="button" class="active" data-lang="vi">VI</button>
-          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="en" title="English" aria-label="English">
+            <svg viewBox="0 0 60 40" width="28" height="19" aria-hidden="true">
+              <rect width="60" height="40" fill="#012169"/>
+              <path d="M0,0 L60,40 M60,0 L0,40" stroke="#ffffff" stroke-width="7"/>
+              <path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3.6"/>
+              <path d="M30,0 V40 M0,20 H60" stroke="#ffffff" stroke-width="11"/>
+              <path d="M30,0 V40 M0,20 H60" stroke="#C8102E" stroke-width="6.5"/>
+            </svg>
+          </button>
+          <button type="button" class="active" data-lang="vi" title="Tiếng Việt" aria-label="Tiếng Việt">
+            <svg viewBox="0 0 60 40" width="28" height="19" aria-hidden="true">
+              <rect width="60" height="40" fill="#DA251D"/>
+              <polygon points="30,8.5 33.1,17.8 42.9,17.8 35,23.5 38,32.8 30,27.1 22,32.8 25,23.5 17.1,17.8 26.9,17.8" fill="#FFFF00"/>
+            </svg>
+          </button>
         </div>
         <div class="sing-up-button">
           <a href="#account" data-goto="account" data-account-tab="register" data-i18n="btnSignIn">Đăng Nhập</a>
@@ -470,6 +483,41 @@
   </div>
 
   <div class="toast-container" id="toastContainer"></div>
+
+  <!-- FLOATING CONTACT STACK (MAIL + ZALO + HOTLINE) GIỐNG SIMPLEBIMVN.COM -->
+  <div class="vr-contact-stack" id="buttonContactVr" aria-label="Liên hệ nhanh">
+    <a class="vr-btn vr-mail" href="#contact" data-nav="contact" title="Liên hệ & Hỗ trợ Email" aria-label="Liên hệ Email">
+      <span class="vr-pulse"></span>
+      <span class="vr-circle">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2"/>
+          <polyline points="3,7 12,13 21,7"/>
+        </svg>
+      </span>
+    </a>
+
+    <a class="vr-btn vr-zalo" href="https://zalo.me/0393425871" target="_blank" rel="noopener" title="Chat Zalo: 0393 425 871" aria-label="Chat Zalo">
+      <span class="vr-pulse"></span>
+      <span class="vr-circle">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path d="M12 3C6.8 3 2.6 6.6 2.6 11.1c0 2.5 1.3 4.8 3.4 6.3l-.9 3.2 3.4-1.7c1.1.3 2.3.5 3.5.5 5.2 0 9.4-3.6 9.4-8.3S17.2 3 12 3z" fill="#ffffff"/>
+          <text x="12" y="13.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="6.4" fill="#0088ff">Zalo</text>
+        </svg>
+      </span>
+    </a>
+
+    <div class="vr-phone-row">
+      <a class="vr-phone-bar" href="tel:0393425871">0393 425 871</a>
+      <a class="vr-btn vr-phone" href="tel:0393425871" title="Gọi Hotline: 0393 425 871" aria-label="Gọi Hotline 0393 425 871">
+        <span class="vr-pulse"></span>
+        <span class="vr-circle">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="#ffffff" aria-hidden="true">
+            <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+  </div>
 
   <script src="js/config.js"></script>
   <script src="js/data.js"></script>
