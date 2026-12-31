@@ -23,12 +23,15 @@ window.NTB_I18N = {
     mobTools: "NTB TOOLS (39 Công cụ)",
     mobSignIn: "Đăng Nhập / Dùng thử 14 ngày",
 
+    heroSlogan1: "⚡ DỰNG NHANH • TÍNH CHUẨN • XUẤT BẢN VẼ TỨC THÌ",
     heroSub1: "PHẦN MỀM TỰ ĐỘNG HÓA TÍNH TOÁN & TRIỂN KHAI KẾT CẤU REVIT (2020–2027)",
     heroBuy: "ĐẶT MUA",
     heroTrial: "DÙNG THỬ 14 NGÀY",
+    heroSlogan2: "🤖 RA LỆNH TỰ NHIÊN • ĐIỀU KHIỂN REVIT, CAD & SAP",
     heroSub2: "KẾT NỐI TRỰC TIẾP CLAUDE & ANTIGRAVITY ↔ REVIT • AUTOCAD • SAP2000 / ETABS",
     heroCreateAcc: "TẠO TÀI KHOẢN",
     heroGetSetup: "TẢI BỘ CÀI",
+    brandSlogan: "“Dựng nhanh • Tính chuẩn • Xuất bản vẽ tức thì”",
 
     spTitle: "Hệ sinh thái công cụ cho kỹ sư kết cấu Việt Nam",
     spSub: "Đồng bộ quy trình từ tính toán SAP2000/ETABS đến triển khai bản vẽ Revit & AutoCAD",
@@ -192,12 +195,15 @@ window.NTB_I18N = {
     mobTools: "NTB TOOLS (39 Tools)",
     mobSignIn: "Sign In / 14-Day Trial",
 
+    heroSlogan1: "⚡ MODEL FAST • SYNC ACCURATELY • DRAFT INSTANTLY",
     heroSub1: "STRUCTURAL MODELING, DESIGN SYNC & DRAFTING AUTOMATION FOR REVIT (2020–2027)",
     heroBuy: "GET LICENSE",
     heroTrial: "14-DAY FREE TRIAL",
+    heroSlogan2: "🤖 PROMPT NATURALLY • DRIVE REVIT, CAD & SAP",
     heroSub2: "DIRECT AI CONTROL FOR CLAUDE & ANTIGRAVITY ↔ REVIT • AUTOCAD • SAP2000 / ETABS",
     heroCreateAcc: "CREATE ACCOUNT",
     heroGetSetup: "DOWNLOAD SETUP",
+    brandSlogan: "“Model Fast • Sync Accurately • Draft Instantly”",
 
     spTitle: "Complete Structural Automation Ecosystem",
     spSub: "Seamless engineering workflow from SAP2000/ETABS analysis to Revit & AutoCAD deliverables",
