@@ -39,7 +39,6 @@ window.NTB_I18N = {
     spLabel4: "Đồng bộ SAP & ETABS",
     spNum5: "14 Ngày",
     spLabel5: "Dùng thử miễn phí",
-    spLabel6: "Số người truy cập",
 
     visualSub: "Bấm xem trọn bộ 39 công cụ →",
     showSub: "Phần mềm hỗ trợ dựng mô hình, đồng bộ nội lực & triển khai bản vẽ kết cấu chuyên nghiệp",
@@ -167,8 +166,7 @@ window.NTB_I18N = {
     ftHelpOtp: "› Quên mật khẩu OTP",
     ftQuickTitle: "Liên hệ nhanh",
     ftQuickPhone: "📞 Hotline: 0393 425 871 (Mr. Bình)",
-    ftZaloBtn: "Chat Zalo",
-    ftVisitorLabel: "Số người truy cập:"
+    ftZaloBtn: "Chat Zalo"
   },
 
   en: {
@@ -208,7 +206,6 @@ window.NTB_I18N = {
     spLabel4: "SAP2000 & ETABS Sync",
     spNum5: "14 Days",
     spLabel5: "Free Full Trial",
-    spLabel6: "Website Visitors",
 
     visualSub: "Browse all 39 tools →",
     showSub: "Automate structural modeling, analytical synchronization, connections, rebar, and CAD deliverables",
@@ -336,7 +333,6 @@ window.NTB_I18N = {
     ftHelpOtp: "› Forgot Password OTP",
     ftQuickTitle: "Quick Contact",
     ftQuickPhone: "📞 Hotline: +84 393 425 871 (Mr. Binh)",
-    ftZaloBtn: "Chat Zalo",
-    ftVisitorLabel: "Visitors:"
+    ftZaloBtn: "Chat Zalo"
   }
 };
