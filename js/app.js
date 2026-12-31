@@ -341,6 +341,58 @@
     }
   }
 
+  function renderVisitorCount(count) {
+    const minCount = Math.max(41, Number(CFG.visitorCounter?.minCount || 41));
+    const safeVal = Math.max(minCount, Math.floor(Number(count) || minCount));
+    const formatted = safeVal.toLocaleString("en-US");
+    const homeEl = $("#homeVisitorCount");
+    const footEl = $("#footerVisitorCount");
+    if (homeEl) homeEl.textContent = formatted;
+    if (footEl) footEl.textContent = formatted;
+  }
+
+  async function loadVisitorCounter() {
+    const vc = CFG.visitorCounter || {};
+    const minCount = Math.max(41, Number(vc.minCount || 41));
+    const baseOffset = Number(vc.baseOffset ?? (minCount - 1));
+    const ns = encodeURIComponent(vc.namespace || "ntb-r.github.io");
+    const key = encodeURIComponent(vc.key || "visits");
+
+    let cached = minCount;
+    try {
+      const saved = Number(localStorage.getItem("ntb_visitor_count") || 0);
+      if (Number.isFinite(saved) && saved > cached) cached = saved;
+    } catch {}
+    renderVisitorCount(cached);
+
+    let alreadyCounted = false;
+    try {
+      alreadyCounted = sessionStorage.getItem("ntb_visit_counted") === "1";
+    } catch {}
+
+    try {
+      const endpoint = alreadyCounted
+        ? `https://abacus.jasoncameron.dev/get/${ns}/${key}`
+        : `https://abacus.jasoncameron.dev/hit/${ns}/${key}`;
+      let res = await fetch(endpoint, { method: "GET", cache: "no-store" });
+      if (!res.ok && alreadyCounted) {
+        res = await fetch(`https://abacus.jasoncameron.dev/hit/${ns}/${key}`, { method: "GET", cache: "no-store" });
+      }
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      if (typeof data?.value === "number" && Number.isFinite(data.value)) {
+        const total = Math.max(minCount, baseOffset + data.value);
+        renderVisitorCount(total);
+        try {
+          sessionStorage.setItem("ntb_visit_counted", "1");
+          localStorage.setItem("ntb_visitor_count", String(total));
+        } catch {}
+      }
+    } catch {
+      renderVisitorCount(cached);
+    }
+  }
+
   function switchAccountTab(tab) {
     $$("#accountTabs button").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
     $$(".tab-panel").forEach(p => p.classList.toggle("active", p.id === `panel-${tab}`));
@@ -574,5 +626,6 @@
     const hash = window.location.hash.replace("#", "");
     navigate(validViews.includes(hash) ? hash : "overview");
     loadLiveAppInfo();
+    loadVisitorCounter();
   });
 })();

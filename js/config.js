@@ -14,6 +14,14 @@ window.NTB_CONFIG = {
   currentVersion: "V1",
   supportedVersions: "2020 – 2027",
 
+  // Bộ đếm lượt / người truy cập website (tối thiểu 41 người)
+  visitorCounter: {
+    minCount: 41,
+    baseOffset: 40,
+    namespace: "ntb-r.github.io",
+    key: "visits"
+  },
+
   // Kết nối trực tiếp Google Apps Script / Google Sheet bản quyền hiện tại của NTB TOOLS
   googleScriptUrl:
     "https://script.google.com/macros/s/AKfycbz24T4boTrXynXKLmtk2rdjgs4MgUCd-rtKNCLJgyvnHwsX7rQ5FD4jfnvvKb6irbavng/exec",
