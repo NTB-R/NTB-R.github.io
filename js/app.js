@@ -12,6 +12,7 @@
     slide: 0,
     toolCat: "all",
     toolSearch: "",
+    shareCat: "all",
     tutCat: "all",
     tutSearch: "",
     cycle: "yearly",
@@ -21,7 +22,7 @@
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
-  const validViews = ["overview", "tools", "consultant", "pricing", "downloads", "tutorials", "contact", "account"];
+  const validViews = ["overview", "tools", "consultant", "pricing", "downloads", "share", "tutorials", "contact", "account"];
 
   const t = (key) => (I18N[state.lang] && I18N[state.lang][key]) || I18N.vi[key] || key;
   const pick = (obj, field) => (state.lang === "en" && obj[`${field}_en`] !== undefined ? obj[`${field}_en`] : obj[field]);
@@ -98,6 +99,8 @@
     renderPricing();
     renderFaqs();
     renderDownloads();
+    renderShareChips();
+    renderShare();
   }
 
   function navigate(view, opts = {}) {
@@ -206,8 +209,12 @@
       : `<div class="api-alert error" style="grid-column:1/-1;">${esc(t("noTutMatch"))} "${esc(state.tutSearch)}".</div>`;
   }
 
-  function openDetailModal({ title, subtitle, badge, icon, steps, youtubeUrl, previewImg }) {
+  function openDetailModal({ title, subtitle, badge, icon, steps, youtubeUrl, previewImg, actionHtml }) {
     const yt = ytEmbed(youtubeUrl);
+    const footerActions = actionHtml || `
+      <button class="btn-dce-solid sm" id="modalRegBtn">${esc(t("btnTrial14"))}</button>
+      <a class="btn-dce-outline sm" href="${esc(CFG.admin.zaloUrl)}" target="_blank" rel="noopener">Zalo: ${esc(CFG.admin.phoneDisplay)}</a>
+    `;
     $("#detailModalBody").innerHTML = `
       <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;padding-right:28px;">
         <div class="item-icon"><img src="${esc(icon)}" alt="" /></div>
@@ -221,14 +228,16 @@
       <strong style="font-size:12px;color:#1f5fa8;">${esc(t("modalStepsTitle"))}</strong>
       <ol class="modal-steps">${(steps || []).map(s => `<li>${esc(s)}</li>`).join("")}</ol>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <button class="btn-dce-solid sm" id="modalRegBtn">${esc(t("btnTrial14"))}</button>
-        <a class="btn-dce-outline sm" href="${esc(CFG.admin.zaloUrl)}" target="_blank" rel="noopener">Zalo: ${esc(CFG.admin.phoneDisplay)}</a>
+        ${footerActions}
       </div>
     `;
-    $("#modalRegBtn").onclick = () => {
-      closeDetailModal();
-      navigate("account", { accountTab: "register" });
-    };
+    const regBtn = $("#modalRegBtn");
+    if (regBtn) {
+      regBtn.onclick = () => {
+        closeDetailModal();
+        navigate("account", { accountTab: "register" });
+      };
+    }
     $("#detailModal").classList.add("open");
     $("#detailModal").setAttribute("aria-hidden", "false");
   }
@@ -302,6 +311,43 @@
     $("#downloadsGrid").innerHTML =
       card("revit", "NTB TOOLS for Revit (2020–2027)", "assets/icons/SteelFrame.png") +
       card("connector", "NTB AI Connector Hub (2020–2027)", "assets/icons/McpServer.png");
+  }
+
+  function renderShareChips() {
+    const el = $("#shareCategoryChips");
+    if (!el || !DATA.shareCategories) return;
+    el.innerHTML = DATA.shareCategories
+      .map(c => `<button class="chip ${state.shareCat === c.id ? "active" : ""}" data-share-cat="${esc(c.id)}">${esc(pick(c, "label"))}</button>`)
+      .join("");
+  }
+
+  function renderShare() {
+    const el = $("#shareGrid");
+    if (!el || !DATA.sharedTools) return;
+    const list = DATA.sharedTools.filter(item => state.shareCat === "all" || item.category === state.shareCat);
+    el.innerHTML = list.map(item => {
+      const bullets = pick(item, "bullets") || [];
+      return `
+        <article class="dl-card share-card">
+          <div class="dl-head">
+            <img src="${esc(item.icon)}" alt="" />
+            <div>
+              <span class="share-badge">${esc(pick(item, "badge"))}</span>
+              <h3>${esc(pick(item, "title"))}</h3>
+              <div class="dl-meta">${esc(item.fileName)} • ${esc(pick(item, "meta"))}</div>
+            </div>
+          </div>
+          ${item.previewImg ? `<div class="share-preview" data-open-share="${esc(item.id)}"><img src="${esc(item.previewImg)}" alt="${esc(pick(item, "title"))}" loading="lazy" /></div>` : ""}
+          <p>${esc(pick(item, "summary"))}</p>
+          <ul class="share-bullets">${bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
+          ${item.sha256 ? `<div class="dl-sha" title="${esc(t("shaTitle"))}">SHA-256: ${esc(item.sha256)}</div>` : ""}
+          <div class="share-actions">
+            <a class="btn-dce-solid sm" href="${esc(item.url)}" download="${esc(item.fileName)}">${esc(t("btnShareDl"))} (${esc(item.fileName)})</a>
+            <button type="button" class="btn-dce-outline sm" data-open-share="${esc(item.id)}">${esc(t("btnShareGuide"))}</button>
+          </div>
+        </article>
+      `;
+    }).join("");
   }
 
   async function apiGet(params) {
@@ -517,6 +563,29 @@
 
       const tc = e.target.closest("[data-tool-cat-chip]");
       if (tc) { state.toolCat = tc.dataset.toolCatChip; renderToolChips(); renderTools(); return; }
+
+      const sc = e.target.closest("[data-share-cat]");
+      if (sc) { state.shareCat = sc.dataset.shareCat; renderShareChips(); renderShare(); return; }
+
+      const shareCard = e.target.closest("[data-open-share]");
+      if (shareCard) {
+        const item = (DATA.sharedTools || []).find(x => x.id === shareCard.dataset.openShare);
+        if (item) {
+          openDetailModal({
+            title: `${pick(item, "title")} — ${item.fileName}`,
+            subtitle: pick(item, "summary"),
+            badge: pick(item, "badge"),
+            icon: item.icon,
+            steps: pick(item, "steps"),
+            previewImg: item.previewImg || "",
+            actionHtml: `
+              <a class="btn-dce-solid sm" href="${esc(item.url)}" download="${esc(item.fileName)}">${esc(t("shareModalCta"))} (${esc(item.fileName)})</a>
+              <a class="btn-dce-outline sm" href="${esc(CFG.admin.zaloUrl)}" target="_blank" rel="noopener">Zalo: ${esc(CFG.admin.phoneDisplay)}</a>
+            `
+          });
+        }
+        return;
+      }
 
       const gc = e.target.closest("[data-tut-cat]");
       if (gc) { state.tutCat = gc.dataset.tutCat; renderTutorialChips(); renderTutorials(); return; }

@@ -348,6 +348,93 @@ window.NTB_DATA = {
     { id: "license-mgr", category: "utils", icon: "assets/icons/Copilot.png", name: "License & Updates", enName: "Dagi_LicenseCmd", desc: "Đăng nhập tài khoản, kiểm tra bản quyền & cập nhật từ Google Drive.", desc_en: "Sign in, verify license status & install latest updates.", tutorialId: "guide-grids" }
   ],
 
+  shareCategories: [
+    { id: "all", label: "Tất cả (2)", label_en: "All (2)" },
+    { id: "cad", label: "AutoCAD LISP (1)", label_en: "AutoCAD LISP (1)" },
+    { id: "excel", label: "Excel VBA ↔ SAP2000 (1)", label_en: "Excel VBA ↔ SAP2000 (1)" }
+  ],
+
+  sharedTools: [
+    {
+      id: "bt-coordinates-lsp",
+      category: "cad",
+      badge: "MIỄN PHÍ • AUTOCAD LISP",
+      badge_en: "FREE • AUTOCAD LISP",
+      icon: "assets/icons/PileCoord.png",
+      title: "Pile & Coordinate Tools (BT)",
+      title_en: "Pile & Coordinate Tools (BT)",
+      fileName: "(BT)COORDINATES.LSP",
+      url: "downloads/share/(BT)COORDINATES.LSP",
+      meta: ".LSP • Lệnh BT • 21.1 KB",
+      meta_en: ".LSP • Command: BT • 21.1 KB",
+      sha256: "A6192A10B9DCB53C9A1AA5F2D8E0E2D2D3523DD1538F13FC57F180CCD2232D80",
+      previewImg: "assets/share/bt_coordinates_ui.png",
+      summary: "Lisp AutoCAD tổng hợp 2 chế độ: xuất bảng tọa độ cọc từ Polyline (hỗ trợ hệ trục CAD/Survey & tọa độ VN2000/Project) và đánh số cọc + vẽ polyline tuyến theo 8 hướng.",
+      summary_en: "All-in-one AutoCAD AutoLISP suite with 2 modes: export pile coordinate tables from a Polyline (CAD/Survey axes & raw VN2000/Project units) and batch-number piles + route polyline across 8 directions.",
+      bullets: [
+        "Mode 1 — Coordinate Table: Xuất bảng tọa độ PILE | Xp (M) | Yp (M) từ LWPOLYLINE; hỗ trợ hệ trục CAD/Survey & giữ nguyên tọa độ VN2000 hoặc chia 1000.",
+        "Mode 2 — Pile Numbering & Route Polyline: Pick 1 cọc mẫu (CIRCLE hoặc LWPOLYLINE vuông/chữ nhật), quét vùng để đánh số P01, P02… theo 8 hướng & nối polyline tuyến.",
+        "Tự lưu Prefix, Padding, Text Height, Continue start Index và hỗ trợ Undo gọn qua 1 lệnh BT duy nhất."
+      ],
+      bullets_en: [
+        "Mode 1 — Coordinate Table: Generates PILE | Xp (M) | Yp (M) CAD tables from an LWPOLYLINE with CAD/Survey axis swap & raw VN2000 or /1000 scaling.",
+        "Mode 2 — Pile Numbering & Route Polyline: Pick a sample pile (CIRCLE or square/rect LWPOLYLINE), window-select to number P01, P02… across 8 directions & draw the route polyline.",
+        "Remembers Prefix, Padding, Text Height, Continue start Index with clean single-command BT execution and Undo mark."
+      ],
+      steps: [
+        "Tải tệp (BT)COORDINATES.LSP về máy.",
+        "Mở AutoCAD, gõ lệnh APPLOAD (hoặc kéo thả tệp .lsp vào vùng vẽ) để nạp Lisp.",
+        "Gõ lệnh BT → chọn 'Coordinate Table (Single Polyline)' hoặc 'Pile Numbering & Route Polyline'.",
+        "Chỉnh Prefix, Padding, Text Height, hệ trục/hệ tọa độ rồi bấm 'Select Objects' để chạy."
+      ],
+      steps_en: [
+        "Download (BT)COORDINATES.LSP to your computer.",
+        "In AutoCAD, run APPLOAD (or drag and drop the .lsp file into the drawing window) to load the routine.",
+        "Type BT → select 'Coordinate Table (Single Polyline)' or 'Pile Numbering & Route Polyline'.",
+        "Configure Prefix, Padding, Text Height and Coordinate System, then click 'Select Objects'."
+      ]
+    },
+    {
+      id: "sap2000-exchange-comb",
+      category: "excel",
+      badge: "MIỄN PHÍ • EXCEL VBA ↔ SAP2000",
+      badge_en: "FREE • EXCEL VBA ↔ SAP2000",
+      icon: "assets/icons/CsiSync.png",
+      title: "SAP2000 Load Combos Exchange (Excel VBA)",
+      title_en: "SAP2000 Load Combos Exchange (Excel VBA)",
+      fileName: "EXCHANGECOMB.xlsm",
+      url: "downloads/share/EXCHANGECOMB.xlsm",
+      meta: ".XLSM • CSI OAPI • 73.6 KB",
+      meta_en: ".XLSM • CSI OAPI • 73.6 KB",
+      sha256: "B6E50D6BAF4EB85744C0CC7D6DA82089AA52A6ECB940867E303C228640DB4FB9",
+      previewImg: "assets/share/exchangecomb_ui.png",
+      summary: "File Excel Macro trao đổi 2 chiều Load Pattern, Load Type, Load Combination & Envelope trực tiếp với mô hình SAP2000 đang mở qua CSI SAP2000 API.",
+      summary_en: "Excel VBA workbook for 2-way exchange of Load Patterns, Load Types, Load Combinations & Envelopes directly with an active SAP2000 model via CSI OAPI.",
+      bullets: [
+        "Nút IMPORT (SAP_GET_ALL): Lấy toàn bộ Load Pattern, Load Type, Envelope & hệ số Load Combination từ SAP2000 đang mở về Excel.",
+        "Nút EXPORT (SAP_UPDATE_ALL): Đẩy danh sách Load Pattern, tổ hợp tải trọng & Envelope đã chỉnh sửa trên Excel ngược lại vào SAP2000.",
+        "Nút GET NAME (SAP_AUTO_NAME_COMBOS): Tự động đặt tên tổ hợp rõ ràng theo hệ số tải trọng ngay trên bảng tính."
+      ],
+      bullets_en: [
+        "IMPORT button (SAP_GET_ALL): Reads Load Patterns, Load Types, Envelopes & Combination factors from an open SAP2000 model into Excel.",
+        "EXPORT button (SAP_UPDATE_ALL): Pushes edited Load Patterns, Combinations & Envelopes from Excel back into SAP2000 via CSI.SAP2000.API.",
+        "GET NAME button (SAP_AUTO_NAME_COMBOS): Automatically names combinations cleanly from active load factors in the sheet."
+      ],
+      steps: [
+        "Tải tệp EXCHANGECOMB.xlsm về máy. Nếu Windows chặn Macro tải từ web, chuột phải vào tệp → Properties → tích Unblock → OK.",
+        "Mở tệp bằng Microsoft Excel và bấm Enable Content (Enable Macros).",
+        "Mở song song mô hình SAP2000 cần làm việc.",
+        "Bấm IMPORT để đọc tổ hợp từ SAP2000; chỉnh hệ số/Envelope trên Excel (hoặc bấm GET NAME) rồi bấm EXPORT để cập nhật lại vào SAP2000."
+      ],
+      steps_en: [
+        "Download EXCHANGECOMB.xlsm. If Windows blocks web-downloaded macros, right-click the file → Properties → check Unblock → OK.",
+        "Open EXCHANGECOMB.xlsm in Microsoft Excel and click Enable Content (Enable Macros).",
+        "Open your target SAP2000 model alongside Excel.",
+        "Click IMPORT to read combinations from SAP2000, edit factors/envelopes (or use GET NAME), then click EXPORT to push updates back to SAP2000."
+      ]
+    }
+  ],
+
   faqs: [
     {
       q: "NTB TOOLS chạy trên các phiên bản Revit / AutoCAD nào?",
